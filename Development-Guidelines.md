@@ -21,11 +21,11 @@ Please follow the following base rules:
 2. Document parts that are hard, but don't overdo it.
 3. Write unit tests for any parts that can be automatically tested.
 
-## Create a merge request
-A merge request should describe what issue it's solving. That can simply be a reference to it. 
+## Create a pull request
+A pull request should describe what issue it's solving. That can simply be a reference to it. 
 
 ## Get peer reviewing
-Get someone else to look at said merge-request, and fix problems that person finds.
+Get someone else to look at said pull-request, and fix problems that person finds.
 
 A reviewer should check:
 1. Code quality
