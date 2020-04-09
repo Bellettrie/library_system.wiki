@@ -9,12 +9,11 @@ The next-up column should contain some tasks that need to be done. If no tasks a
 As soon as you've found an issue, assign it to yourself. Also, on the issue tracker board, move it to work in progress.
 
 ## Create a new branch
-Press the button create branch. This will automatically give it the correct form.
-Should you, for some inexplicable reason, want to make the branch yourself, abide by the following formatting:
+Use the following branch name format:
 ISSUE_NUMBER-DESCRIPTION_WITH_UNDERSCORES.
 Example:
 
-41-no_longer-catches_fire
+41-no_longer_catches_fire
 
 ## Program the actual feature
 Please follow the following base rules:
