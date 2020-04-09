@@ -10,7 +10,9 @@ Therefore, we want to split every subversion into three core parts:
 During this phase of the development cycle, we aim to add new functionality.
 
 ## Testing and Cleanup
-During this phase of the development cycle, we assess the current code quality, functional satisfiability, and test the quality of the current system
+During this phase of the development cycle, we assess the current code quality, functional satisfiability, and test the quality of the current system.
+
+It's also explicitly intended to verify that the new functionality does not break existing functionality
 
 ## Appearance improvement
 During this phase of the development cycle, we aim to improve the way the system functions for normal human users. 
