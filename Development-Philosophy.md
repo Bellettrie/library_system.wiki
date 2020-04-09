@@ -14,5 +14,7 @@ During this phase of the development cycle, we assess the current code quality, 
 
 It's also explicitly intended to verify that the new functionality does not break existing functionality
 
+
+[Django Test Framework docs](https://docs.djangoproject.com/en/3.0/topics/testing/overview/)
 ## Appearance improvement
 During this phase of the development cycle, we aim to improve the way the system functions for normal human users. 
