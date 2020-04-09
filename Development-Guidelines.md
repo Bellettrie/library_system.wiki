@@ -1,3 +1,4 @@
+This page contains a structured overview of the process of a developer looking for something to do, and doing that thing.
 
 ## Look for something to start working on
 It may be useful to look at the current list of issues. Especially look at the current project that is worked on.
@@ -25,7 +26,7 @@ Please follow the following base rules:
 A merge request should describe what issue it's solving. That can simply be a reference to it. 
 
 ## Get peer reviewing
-Get someone else to look at said merge-request, and fix problems that person finds
+Get someone else to look at said merge-request, and fix problems that person finds.
 
 A reviewer should check:
 1. Code quality
