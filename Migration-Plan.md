@@ -1,0 +1,14 @@
+
+1. check absence of old database / clear it
+2. migrate
+3. load_works_from_db 2
+4. load_authors_from_db
+5. load_authors_matched_to_works
+6. load_series_titles
+7. load_members_from_db
+8. load_lendings_from_db
+9. load_categories
+10. load_committees
+11. set_author_sort_text
+12. read_committee_csv
+13. 
