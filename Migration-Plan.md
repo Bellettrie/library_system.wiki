@@ -11,4 +11,6 @@
 10. load_committees
 11. set_author_sort_text
 12. read_committee_csv
-13. set_author_identifying_codes
+13. load_book_codes
+14. set_author_identifying_codes
+
