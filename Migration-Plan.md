@@ -16,3 +16,4 @@
 15. load_comments
 16. load_ratings
 17. load_recodings
+18. set_year_publication
