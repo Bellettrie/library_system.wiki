@@ -13,4 +13,6 @@
 12. read_committee_csv
 13. load_book_codes
 14. set_author_identifying_codes
-
+15. load_comments
+16. load_ratings
+17. load_recodings
