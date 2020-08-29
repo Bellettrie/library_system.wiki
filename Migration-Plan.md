@@ -17,3 +17,5 @@
 16. load_ratings
 17. load_recodings
 18. set_year_publication
+19. something_load_member_types
+20. something_else_load_member_types
