@@ -13,5 +13,9 @@ We use Tailwind, in combination with Daisy UI for the visual part of the fronten
 Sometimes simple templating doesn't suffice. For most of these cases we employ HTMX to allow re-rendering of parts of the page (on the server) without having to write any javascript scripting. This means for instance that a small form can pop up on a page if an edit button is pressed, and when saving in the popup the page could automatically refresh.
 We use this to get the system to feel more modern, while fundamentally being simple. 
 
+# Postgresql
+We use Postgresql as our database. We picked this one because its free, open-source and an industry standard. 
+Generally, we have Django write our database queries, writing only simple python code. However, if requirements (performance or otherwise) require raw sql, we do not principally forbid the usage of this. As an example, our membership & lending statistics are raw sql queries, and the search feature also has parts that are raw sql. 
+
 # Deployment
 The site is primarily deployed onto a virtual machine. This VM runs the site, as well as a development copy.  It uses Caddy as its reverse proxy.
