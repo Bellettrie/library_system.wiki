@@ -40,8 +40,7 @@ classDiagram
 ```mermaid
 classDiagram
     Work <|-- Series
-    Work <|-- Publication
-    Publication <-- Item
+    Work <-- Item
     Item: BookCode
     Series: BookCode
     Work : Title
