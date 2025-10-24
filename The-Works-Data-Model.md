@@ -6,6 +6,50 @@ The Bellettrie administration System needs to know about different books, and bo
 3. The information is used by the books-committee to keep track of what we already have, and to know what to buy.
 
 # The current Data Model
+```mermaid
 
+classDiagram
+    Work <-- SubWork
+    Publication <-- Item
+    Publication <-- WorkInPublication
+    Item: BookCode
+    Work <-- Publication
+
+    Work <|-- WorkInSeries
+    WorkInSeries <|-- SeriesNode
+    SeriesNode <|-- Series
+    Series <|-- CreatorToSeries
+    Creator <|-- CreatorToSeries
+        SubWork <-- WorkInPublication
+
+    Series: BookCode
+    Work : Title
+    Work : SubTitle
+    Work <-- CreatorToWork
+    CreatorToWork --> Creator
+    Creator: FirstName
+    Creator: LastName
+```
 
 # Improved Data Model
+
+
+```mermaid
+classDiagram
+    Work <|-- Series
+    Work <|-- Publication
+    Publication <-- Item
+    Item: BookCode
+    Series: BookCode
+    Work : Title
+    Work : SubTitle
+    Work <-- CreatorToWork
+    CreatorToWork --> Creator
+    Creator: FirstName
+    Creator: LastName
+    Work <-- WorkRelation
+    Work <-- WorkRelation
+    WorkRelation: Type
+    WorkRelation: positionNumeric
+    WorkRelation: positionText
+```
