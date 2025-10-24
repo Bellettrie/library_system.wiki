@@ -43,7 +43,7 @@ classDiagram
 ```mermaid
 classDiagram
     Work <|-- Series
-    Work <-- Item:is
+    Work <-- Item:copy_of
     Item: BookCode
     Series: BookCode
     Work : Title
