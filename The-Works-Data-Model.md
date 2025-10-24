@@ -7,3 +7,5 @@ The Bellettrie administration System needs to know about different books, and bo
 
 # The current Data Model
 
+
+# Improved Data Model
