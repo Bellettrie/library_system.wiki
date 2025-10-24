@@ -14,13 +14,13 @@ classDiagram
     Publication <-- WorkInPublication
     Item: BookCode
     Work <|-- Publication
-    Work <-- WorkInSeries
+    Work -- WorkInSeries
     SeriesNode <|-- WorkInSeries
     SeriesNode <|-- Series
     SeriesNode --> Series
-    Series <|-- CreatorToSeries
-    Creator <|-- CreatorToSeries
-        SubWork <-- WorkInPublication
+    Series <-- CreatorToSeries
+    Creator <-- CreatorToSeries
+    SubWork <-- WorkInPublication
 
     Series: BookCode
     Series: Title
@@ -31,7 +31,6 @@ classDiagram
     CreatorToWork --> Creator
     Creator: FirstName
     Creator: LastName
-
 ```
 
 # Improved Data Model
