@@ -9,18 +9,22 @@ The Bellettrie administration System needs to know about different books, and bo
 ```mermaid
 
 classDiagram
-    Work <|-- SubWork
+    Work <|-- SubWork 
     Publication <-- Item
-    Publication <-- WorkInPublication
     Item: BookCode
+
+    Publication <-- WorkInPublication
+    SubWork <-- WorkInPublication
+
     Work <|-- Publication
     Work -- WorkInSeries
     SeriesNode <|-- WorkInSeries
+
     SeriesNode <|-- Series
-    SeriesNode --> Series
+    SeriesNode --> Series:part_of
     Series <-- CreatorToSeries
     Creator <-- CreatorToSeries
-    SubWork <-- WorkInPublication
+
 
     Series: BookCode
     Series: Title
@@ -39,7 +43,7 @@ classDiagram
 ```mermaid
 classDiagram
     Work <|-- Series
-    Work <-- Item
+    Work <-- Item:is
     Item: BookCode
     Series: BookCode
     Work : Title
@@ -48,8 +52,8 @@ classDiagram
     CreatorToWork --> Creator
     Creator: FirstName
     Creator: LastName
-    Work <-- WorkRelation
-    Work <-- WorkRelation
+    Work <-- WorkRelation:work
+    Work <-- WorkRelation:relates_to
     WorkRelation: Type
     WorkRelation: positionNumeric
     WorkRelation: positionText
